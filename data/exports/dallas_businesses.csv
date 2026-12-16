@@ -1,0 +1,392 @@
+﻿osm_id,name,category,address,street,house_number,city,postcode,state,county,phone,website,email,latitude,longitude,source,source_url
+node/1584229910,Firestone,body_shop,,,,,,TX,Dallas,,,,32.9766682,-96.7644012,openstreetmap,https://www.openstreetmap.org/node/1584229910
+node/2078416209,Ger's Brake Service,body_shop,,,,,,TX,Dallas,+1-214-946-7380,,,32.7514622,-96.8138529,openstreetmap,https://www.openstreetmap.org/node/2078416209
+node/2412397067,Christian Brothers Automotive,body_shop,,,,,,TX,Dallas,,,,32.9477255,-96.6213149,openstreetmap,https://www.openstreetmap.org/node/2412397067
+node/2587846683,Lute Riley Collision Center,body_shop,,Goldmark,13561,Dallas,75240,TX,Dallas,+1-214-357-2700,https://www.luterileycollisioncenter.com/,,32.9336416,-96.7574724,openstreetmap,https://www.openstreetmap.org/node/2587846683
+node/2713861921,Smith Offroad and Performance,body_shop,,Skylane Drive,3201,Carrollton,75006,TX,Dallas,+1 972-3026742,https://smithoffroad.com/,,32.9787024,-96.8491484,openstreetmap,https://www.openstreetmap.org/node/2713861921
+node/3166055229,Grand Prairie Ford Service and Auto Repair Center,body_shop,,,,,,TX,Dallas,,,,32.7612034,-96.9972755,openstreetmap,https://www.openstreetmap.org/node/3166055229
+node/3656984568,TintandAudio,body_shop,,,,,,TX,Dallas,,,,32.9483887,-96.8380989,openstreetmap,https://www.openstreetmap.org/node/3656984568
+node/3833228567,Kwik Kar,body_shop,,,,,,TX,Dallas,,,,32.9394556,-96.7629351,openstreetmap,https://www.openstreetmap.org/node/3833228567
+node/5649897887,Brakes Plus,body_shop,,Rowlett Road,4902,Rowlett,75088,TX,Dallas,+1-972-412-7075,https://www.brakesplus.com,,32.904439,-96.568906,openstreetmap,https://www.openstreetmap.org/node/5649897887
+node/5822106936,El Renegado Body Shop,body_shop,,North Beckley Avenue,201,Dallas,75203,TX,Dallas,+1-214-434-1720,https://www.elrenegadobodyshopllc.com/,,32.7466496,-96.8230605,openstreetmap,https://www.openstreetmap.org/node/5822106936
+node/5844877912,German Motor Works,body_shop,,,,,,TX,Dallas,,,,32.9319755,-96.7006444,openstreetmap,https://www.openstreetmap.org/node/5844877912
+node/7724638017,Meineke,body_shop,,Valley View Lane,2513,,,TX,Dallas,+19726164143,https://www.meineke.com/locations/tx/farmers-branch-2827/,,32.9242049,-96.895719,openstreetmap,https://www.openstreetmap.org/node/7724638017
+node/7747822196,Firestone,body_shop,,Gus Thomasson Road,3501,Mesquite,75150,TX,Dallas,,,,32.8119952,-96.6353844,openstreetmap,https://www.openstreetmap.org/node/7747822196
+node/7907162410,Lake Highlands Automotive,body_shop,,,,,,TX,Dallas,,,,32.8948733,-96.717422,openstreetmap,https://www.openstreetmap.org/node/7907162410
+node/8037307635,,body_shop,,,,,,TX,Dallas,,,,32.663059,-96.9535236,openstreetmap,https://www.openstreetmap.org/node/8037307635
+node/8240580704,Crash Champions,collision_repair,,Midway Rd,2309,,,TX,Dallas,+1 972-407-0275,https://crashchampions.com/locations/crash-champions-carrollton,,32.9699899,-96.8432807,openstreetmap,https://www.openstreetmap.org/node/8240580704
+node/8362782669,Old Town Automotive,body_shop,,South Broadway Street,1005,,,TX,Dallas,+1 972-245-0615,,,32.9533302,-96.9081714,openstreetmap,https://www.openstreetmap.org/node/8362782669
+node/8373433367,TRB Motorsports,body_shop,,,,,,TX,Dallas,,,,32.9681597,-96.9127887,openstreetmap,https://www.openstreetmap.org/node/8373433367
+node/9196651525,"Top Choice - Wheels, Tires, & Autocare",body_shop,,,,,,TX,Dallas,,,,32.6621854,-96.9100505,openstreetmap,https://www.openstreetmap.org/node/9196651525
+node/9357014422,Christian Brothers Automotive Valley Ranch,body_shop,,Valley Ranch Parkway South,600,Irving,75063,TX,Dallas,+19724573002,,,32.922532,-96.9544509,openstreetmap,https://www.openstreetmap.org/node/9357014422
+node/9359589185,Atomic Auto Repair,body_shop,,,,,,TX,Dallas,,,,32.7786212,-96.8822702,openstreetmap,https://www.openstreetmap.org/node/9359589185
+node/9408068260,Driver's Edge,body_shop,,North MacArthur Boulevard,8450,Irving,75063,TX,Dallas,+19724449855,https://www.mydriversedge.com/,,32.9221742,-96.9567309,openstreetmap,https://www.openstreetmap.org/node/9408068260
+node/9552509832,Crash Champions,collision_repair,,Crown Drive,1900,,,TX,Dallas,+1 972-437-8536,https://crashchampions.com/locations/crash-champions-farmers-branch,,32.8990383,-96.9127385,openstreetmap,https://www.openstreetmap.org/node/9552509832
+node/9719520356,Dallas Radiator - Muffler Inc.,body_shop,,829 Singleton Blvd,,Dallas,75212,TX,Dallas,+1 214-761-0724,https://dallasradiator.biz,,32.7787853,-96.837037,openstreetmap,https://www.openstreetmap.org/node/9719520356
+node/9754071427,El Pino Engine Repair & Cylinder Head Shop,body_shop,,W Miller Rd,3529,Garland,75041,TX,Dallas,+1 214-703-5190,https://elpinoenginerepair.com,,32.8950508,-96.6841035,openstreetmap,https://www.openstreetmap.org/node/9754071427
+node/10042804017,Firestone,body_shop,,,,,,TX,Dallas,,,,32.8398342,-96.9940752,openstreetmap,https://www.openstreetmap.org/node/10042804017
+node/10081169908,A1 Tires and Wheels,body_shop,,East Ledbetter Drive,1224,Dallas,75216,TX,Dallas,+1 214-374-1744,https://a1tires-wheels.com,,32.6819793,-96.8047014,openstreetmap,https://www.openstreetmap.org/node/10081169908
+node/10149139729,Top Tier Auto Repair,body_shop,,"Farrington Street, Suite A",2533,Dallas,75207,TX,Dallas,+1 945-223-0687,https://www.toptierautodallas.com/,,32.8007781,-96.8408064,openstreetmap,https://www.openstreetmap.org/node/10149139729
+node/10219020138,Pep Boys,body_shop,,North Belt Line Road,1950,Irving,75061,TX,Dallas,,,,32.8346041,-96.9926101,openstreetmap,https://www.openstreetmap.org/node/10219020138
+node/10313584539,Tesla Collision Dallas,body_shop,,Cedar Springs Road,6519,Dallas,75235,TX,Dallas,,,,32.8312839,-96.839066,openstreetmap,https://www.openstreetmap.org/node/10313584539
+node/10703300633,Valley View Car Care,body_shop,,,,,,TX,Dallas,,,,32.9247534,-96.8801545,openstreetmap,https://www.openstreetmap.org/node/10703300633
+node/10772373847,Firestone,body_shop,,,,,,TX,Dallas,,,,32.9091437,-96.9581036,openstreetmap,https://www.openstreetmap.org/node/10772373847
+node/10841199421,Firestone,body_shop,,West Centerville Road,903,Garland,75041,TX,Dallas,,,,32.8603884,-96.6443335,openstreetmap,https://www.openstreetmap.org/node/10841199421
+node/11103565983,Pep Boys,body_shop,,,,,,TX,Dallas,,,,32.6618062,-96.8845947,openstreetmap,https://www.openstreetmap.org/node/11103565983
+node/11185942614,Innovative Autosports,body_shop,,Tarpley Road,2323,Carrollton,75006,TX,Dallas,+19724181996,https://innovativeautosports.com/,,32.975681,-96.8518088,openstreetmap,https://www.openstreetmap.org/node/11185942614
+node/11255245838,Fusion Autowerks,body_shop,,South Garland Avenue,2635,,75041,TX,Dallas,,https://www.facebook.com/p/Fusion-Autowerks-100063898266900/,,32.8863001,-96.6555367,openstreetmap,https://www.openstreetmap.org/node/11255245838
+node/11445218874,Dallas Auto Hospital,body_shop,,,,,,TX,Dallas,,,,32.9133093,-96.7398061,openstreetmap,https://www.openstreetmap.org/node/11445218874
+node/11616389568,Safeplace Automotive,body_shop,,Empire Central Drive,1835,Dallas,75235,TX,Dallas,,,,32.8279924,-96.8586219,openstreetmap,https://www.openstreetmap.org/node/11616389568
+node/11779804975,Dallas Dent Company,collision_repair,,,,,,TX,Dallas,,,,32.8997066,-96.8962296,openstreetmap,https://www.openstreetmap.org/node/11779804975
+node/11787473462,Sewell GMC Service,body_shop,,,,,,TX,Dallas,,,,32.8470282,-96.8359682,openstreetmap,https://www.openstreetmap.org/node/11787473462
+node/11787473463,Sewell Cadillac Service,body_shop,,,,,,TX,Dallas,,,,32.8464472,-96.8348479,openstreetmap,https://www.openstreetmap.org/node/11787473463
+node/11805569943,Professional Auto Repair,body_shop,,,,,,TX,Dallas,,,,32.8859141,-96.7028582,openstreetmap,https://www.openstreetmap.org/node/11805569943
+node/11873422084,Results Paintless Dent Repair,body_shop,,E Trinity Mls Rd,2828,Carrollton,75006,TX,Dallas,+1-469-423-5665,https://resultspdr.com/,info@resultspdr.com,32.9863318,-96.8521895,openstreetmap,https://www.openstreetmap.org/node/11873422084
+node/11905448573,,body_shop,,West Davis Street,918,Dallas,75208,TX,Dallas,+1-214-943-0316,https://www.starkeyservicecenter.com/,,32.7492887,-96.8384697,openstreetmap,https://www.openstreetmap.org/node/11905448573
+node/11974608891,Addison Automotive Service,body_shop,,Inwood Road,14375,Addison,75001,TX,Dallas,,https://addisonautorepairdfw.com/,,32.9490606,-96.8298917,openstreetmap,https://www.openstreetmap.org/node/11974608891
+node/12034848456,Addison AutoPlex,body_shop,,,,,,TX,Dallas,,,,32.9579793,-96.8453674,openstreetmap,https://www.openstreetmap.org/node/12034848456
+node/12055579936,Zoom Performance & Body Shop,body_shop,,East Main Street,2100,Grand Prairie,75050,TX,Dallas,+1-214-677-0008,https://www.zoomperformance.shop,,32.7500169,-96.9754359,openstreetmap,https://www.openstreetmap.org/node/12055579936
+node/12298988521,Texas Collision Centers,body_shop,,Peeler Street,6125,Dallas,75235,TX,Dallas,+1-972-528-9398,https://texascollisioncenters.com/,,32.8299464,-96.8328071,openstreetmap,https://www.openstreetmap.org/node/12298988521
+node/12304871301,Honcura Car Repair,body_shop,,North Story Road,105,,75061,TX,Dallas,+19723990455,,,32.8325644,-96.9760408,openstreetmap,https://www.openstreetmap.org/node/12304871301
+node/12304947106,21st Century Muscle Cars,body_shop,,,,,,TX,Dallas,,,,32.9633433,-96.8381213,openstreetmap,https://www.openstreetmap.org/node/12304947106
+node/12311483753,Texas Collision Centers,body_shop,,N Interstate,1875,Carrollton,75006,TX,Dallas,+1-469-521-9100,https://texascollisioncenters.com/,,32.9664692,-96.919651,openstreetmap,https://www.openstreetmap.org/node/12311483753
+node/12311512323,Texas Collision Centers,body_shop,,Industrial Way,1211,Cedar Hill,75104,TX,Dallas,+1-972-637-8787,https://texascollisioncenters.com/,,32.5658182,-96.9666232,openstreetmap,https://www.openstreetmap.org/node/12311512323
+node/12311586691,Texas Collision Centers,body_shop,,Reeder Rd,11565,Dallas,75229,TX,Dallas,+1-214-239-1200,https://texascollisioncenters.com/,,32.9029197,-96.8965499,openstreetmap,https://www.openstreetmap.org/node/12311586691
+node/12463900157,Caliber Collision,collision_repair,,,,,,TX,Dallas,,,,32.9618886,-96.8380647,openstreetmap,https://www.openstreetmap.org/node/12463900157
+node/12470353448,,body_shop,,,,,,TX,Dallas,,,,32.861556,-96.8546719,openstreetmap,https://www.openstreetmap.org/node/12470353448
+node/12531556794,K3S Auto Repair,body_shop,,North Rogers Road,307,Irving,75061,TX,Dallas,+1 866-537-9110,https://www.k3sautorepair.com/,,32.8169661,-96.9640663,openstreetmap,https://www.openstreetmap.org/node/12531556794
+node/12539211342,Oakcliff Tire & Wheel,body_shop,,West Davis Street,2550,Dallas,75211,TX,Dallas,+1 214 948-6006,https://oakclifftireandwheel.com,,32.7491804,-96.8603146,openstreetmap,https://www.openstreetmap.org/node/12539211342
+node/12560261727,Goodwrench Automotive,body_shop,,Shepherd Drive,701,Garland,,TX,Dallas,+1-972-494-9353,https://goodwrenchautomotive.com,,32.9058098,-96.6968075,openstreetmap,https://www.openstreetmap.org/node/12560261727
+node/12610384190,Kwik Kar Marsh,body_shop,,Marsh Lane,1049,Carrollton,75006,TX,Dallas,+1 469-892-5987,,,32.9547365,-96.8560642,openstreetmap,https://www.openstreetmap.org/node/12610384190
+node/13015146964,,body_shop,,,,,,TX,Dallas,,,,32.653348,-96.7518201,openstreetmap,https://www.openstreetmap.org/node/13015146964
+node/13083938802,Auto Kar,body_shop,,Carl Road,2100,,75061,TX,Dallas,+1-972-554-7799,,,32.8358679,-96.9299533,openstreetmap,https://www.openstreetmap.org/node/13083938802
+node/13121723845,N. B. Exxon,body_shop,,East Belt Line Road,1702,,75081,TX,Dallas,+1 972-234-1762,http://nb-exxon.com/,sammyboulos@yahoo.com,32.9438642,-96.6943716,openstreetmap,https://www.openstreetmap.org/node/13121723845
+node/13295448655,Northaven Automotive,body_shop,,Northaven Road,7931,,,TX,Dallas,+1-214-750-8850,,,32.9018299,-96.7704471,openstreetmap,https://www.openstreetmap.org/node/13295448655
+node/13295452416,Euro Connection,body_shop,,North Central Expressway,11107,,,TX,Dallas,,,,32.9002056,-96.7697652,openstreetmap,https://www.openstreetmap.org/node/13295452416
+node/13371048707,Joe Hudson’s Collision Center,collision_repair,,Old Denton Road,2253,,,TX,Dallas,,https://jhcc.com,,32.9779706,-96.9110427,openstreetmap,https://www.openstreetmap.org/node/13371048707
+node/13411255701,Moses Auto Service & Repair,body_shop,,North Story Road,1716,,75061,TX,Dallas,+1-214-441-3544,,,32.8322997,-96.9761221,openstreetmap,https://www.openstreetmap.org/node/13411255701
+node/13450722720,Take 5 Oil Change,body_shop,,,,,,TX,Dallas,,,,32.5905302,-96.9433957,openstreetmap,https://www.openstreetmap.org/node/13450722720
+node/13522707480,Infamous Audio,body_shop,,Range Drive,1616,Mesquite,75149,TX,Dallas,+1-469-855-1667,,infamousaudiotx@gmail.com,32.7861022,-96.5981378,openstreetmap,https://www.openstreetmap.org/node/13522707480
+node/13522707482,Los Gomez Auto Repair,body_shop,,Range Drive,1750,Mesquite,75149,TX,Dallas,,,,32.7866105,-96.5977388,openstreetmap,https://www.openstreetmap.org/node/13522707482
+node/13524530139,The Hondew Shop,body_shop,,Floyd Circle,13664,,,TX,Dallas,+1-972-437-9520,https://thehondewshop.com,,32.9330546,-96.7465744,openstreetmap,https://www.openstreetmap.org/node/13524530139
+node/13524530140,All-Star Auto Clinic,body_shop,,Floyd Circle,13672,,,TX,Dallas,,,,32.9330507,-96.7468055,openstreetmap,https://www.openstreetmap.org/node/13524530140
+node/13524530141,Best Choice Auto & Body,body_shop,,Floyd Circle,13680,,,TX,Dallas,,,,32.933069,-96.7470577,openstreetmap,https://www.openstreetmap.org/node/13524530141
+node/13564807302,Crash Champions Collision Repair,body_shop,,South Central Expressway,810,,75080,TX,Dallas,,,,32.9421487,-96.7457793,openstreetmap,https://www.openstreetmap.org/node/13564807302
+node/13564851361,Mobile Auto Repair,body_shop,,,,,,TX,Dallas,+1-469-767-9119,,,32.9042632,-96.5785614,openstreetmap,https://www.openstreetmap.org/node/13564851361
+node/13610204155,Kwik Car Lube & Tune,body_shop,,,,,,TX,Dallas,,,,32.5903157,-96.9313012,openstreetmap,https://www.openstreetmap.org/node/13610204155
+node/13620140673,Central Collision Repair,body_shop,,,,,,TX,Dallas,,,,32.9470887,-96.7382277,openstreetmap,https://www.openstreetmap.org/node/13620140673
+node/13624183876,Collision Matrix,collision_repair,,Westburg Alley,1714,,,TX,Dallas,,https://collisionmatrix.com/,,32.8061818,-96.7770638,openstreetmap,https://www.openstreetmap.org/node/13624183876
+node/13659193840,Spring Valley Muffler & Auto Care,body_shop,,West Spring Valley Road,707,,,TX,Dallas,+1 972-234-4944,https://springvalleymuffler.com,,32.9396053,-96.7479232,openstreetmap,https://www.openstreetmap.org/node/13659193840
+node/13659230210,Ross Auto Sales & Repair,body_shop,,South Central Expressway,616,,,TX,Dallas,,,,32.9446094,-96.7409793,openstreetmap,https://www.openstreetmap.org/node/13659230210
+node/13787089917,Highlife Audio Fabrication,body_shop,,Royal Lane,9959,Dallas,75231,TX,Dallas,+1-469-466-8060,,highlifeaudio1@gmail.com,32.8947913,-96.7191146,openstreetmap,https://www.openstreetmap.org/node/13787089917
+node/13793614169,Millenium Car Audio,body_shop,,North Buckner Boulevard,3045,,,TX,Dallas,,,,32.8079523,-96.6835769,openstreetmap,https://www.openstreetmap.org/node/13793614169
+node/13793614175,Moonshadow Custom Wheels,body_shop,,North Buckner Boulevard,3329,,,TX,Dallas,,,,32.8056812,-96.6830032,openstreetmap,https://www.openstreetmap.org/node/13793614175
+node/13793614176,Lakewood Automotive,body_shop,,North Buckner Boulevard,3325,,,TX,Dallas,,,,32.8058175,-96.6830084,openstreetmap,https://www.openstreetmap.org/node/13793614176
+node/13885970880,Sanchez Transmissions,body_shop,,Garland Road,10208,,,TX,Dallas,,,,32.8400065,-96.6940377,openstreetmap,https://www.openstreetmap.org/node/13885970880
+node/13945379101,L&J AUTO SALES & REPAIR,body_shop,,Troy Road,4310,,75098,TX,Dallas,+1-469-350-2166,,,32.9627152,-96.5180539,openstreetmap,https://www.openstreetmap.org/node/13945379101
+node/13947501219,Mavis Tires & Brakes,body_shop,,Forest Central Drive,11690,,,TX,Dallas,,,,32.9079588,-96.7663602,openstreetmap,https://www.openstreetmap.org/node/13947501219
+node/13947501220,Mr. Lube,body_shop,,North Central Expressway,11614,,,TX,Dallas,,,,32.9075467,-96.7681729,openstreetmap,https://www.openstreetmap.org/node/13947501220
+node/13947501222,Gerber Collision & Glass,collision_repair,,Forest Lane,8054,,,TX,Dallas,,,,32.9088014,-96.7661382,openstreetmap,https://www.openstreetmap.org/node/13947501222
+node/13964137171,New Image Autosports,body_shop,,Garland Road,10236,,,TX,Dallas,,https://www.newimageautosports.com/,,32.840926,-96.6928781,openstreetmap,https://www.openstreetmap.org/node/13964137171
+node/13980813495,Take 5 Oil Change,body_shop,,,,,,TX,Dallas,,,,32.8525596,-96.993011,openstreetmap,https://www.openstreetmap.org/node/13980813495
+node/13988825002,Sam's Club Auto Tire & Battery,body_shop,,Lyndon B Johnson Freeway,4062,,75244,TX,Dallas,+1-469-608-6005,,,32.9225255,-96.8429519,openstreetmap,https://www.openstreetmap.org/node/13988825002
+node/13995763957,Kwik Kar Auto Center,body_shop,,West Pioneer Drive,1620,Irving,,TX,Dallas,+1-972-259-5823,,,32.8220669,-96.9674623,openstreetmap,https://www.openstreetmap.org/node/13995763957
+node/13995802035,Ricks Tire & Auto Service,body_shop,,West Irving Boulevard,1605,Irving,,TX,Dallas,,https://ricks-inc.com/,,32.8204111,-96.9649271,openstreetmap,https://www.openstreetmap.org/node/13995802035
+node/14011204582,Kwik Kar Oil Change & Auto Care,body_shop,,,,,,TX,Dallas,,,,32.9717551,-96.6831001,openstreetmap,https://www.openstreetmap.org/node/14011204582
+node/14067149498,Entire Auto Lube,body_shop,,,,,,TX,Dallas,,,,32.8439197,-96.9917939,openstreetmap,https://www.openstreetmap.org/node/14067149498
+node/14144714203,AAA State Inspection,body_shop,,Keller Springs Road,2016,,75006,TX,Dallas,+1 972-242-5122,http://aaastateinspections.com,aaastateinspection@gmail.com,32.972115,-96.8879341,openstreetmap,https://www.openstreetmap.org/node/14144714203
+node/14304882033,Safelite AutoGlass,body_shop,,,,,,TX,Dallas,,,,32.8239765,-96.8327981,openstreetmap,https://www.openstreetmap.org/node/14304882033
+node/14350326581,Tejas Paint & Body Shop,collision_repair,,Fort Worth Avenue,615,Dallas,75208,TX,Dallas,+1 214-698-0369,https://tejaspaintandbody.com/,tejaspaintandbody@hotmail.com,32.7727321,-96.8332842,openstreetmap,https://www.openstreetmap.org/node/14350326581
+way/61698577,Kwik Kar Lube & Tune,body_shop,,,,,,TX,Dallas,,,,32.83280358256385,-97.00923241871664,openstreetmap,https://www.openstreetmap.org/way/61698577
+way/128420037,,body_shop,,Alpha Road,5544,,,TX,Dallas,,,,32.932554903902,-96.81167355135618,openstreetmap,https://www.openstreetmap.org/way/128420037
+way/194728798,Complete Auto Repair,body_shop,,North Highway 67,1188,Cedar Hill,75104,TX,Dallas,,,,32.612026724466006,-96.9217176834198,openstreetmap,https://www.openstreetmap.org/way/194728798
+way/197635296,Meineke,body_shop,,,,,,TX,Dallas,,,,32.946857608497446,-96.73836498677512,openstreetmap,https://www.openstreetmap.org/way/197635296
+way/220358963,Rallye,body_shop,,,,,,TX,Dallas,,,,32.94930112687377,-96.7328636942917,openstreetmap,https://www.openstreetmap.org/way/220358963
+way/220543259,,body_shop,,Montfort Drive,13645,,,TX,Dallas,,,,32.933582964455375,-96.81384845018675,openstreetmap,https://www.openstreetmap.org/way/220543259
+way/220643320,,body_shop,,Coit Road,14045,,,TX,Dallas,,,,32.939560110009744,-96.76943142373246,openstreetmap,https://www.openstreetmap.org/way/220643320
+way/221149550,Bodyworks Unlimited,body_shop,,Coit Road,12160,,,TX,Dallas,+1-972-385-3499,,,32.91482084619301,-96.76867457523531,openstreetmap,https://www.openstreetmap.org/way/221149550
+way/222817035,Take 5 Oil Change,body_shop,,Lemmon Avenue,4004,Dallas,75219,TX,Dallas,,,,32.81412162290763,-96.8076698054735,openstreetmap,https://www.openstreetmap.org/way/222817035
+way/222817107,,body_shop,,,,,,TX,Dallas,,,,32.80718065,-96.81023279999998,openstreetmap,https://www.openstreetmap.org/way/222817107
+way/256777414,Gas Monkey,body_shop,,Merrell Road,2330,Dallas,75229,TX,Dallas,,https://gasmonkeygarage.com/,,32.88739468921091,-96.90046121535255,openstreetmap,https://www.openstreetmap.org/way/256777414
+way/289562559,Texaco Service Center,body_shop,,,,,,TX,Dallas,,,,32.82695109424711,-96.78630859238254,openstreetmap,https://www.openstreetmap.org/way/289562559
+way/319452372,,body_shop,,,,,,TX,Dallas,,,,32.74537120660283,-96.99991752588343,openstreetmap,https://www.openstreetmap.org/way/319452372
+way/323485070,National Tire and Battery,body_shop,,East Trinity Mills Road,1025,Carrollton,75006,TX,Dallas,,https://www.ntb.com/store/tx/carrollton/1025-e-trinity-mills-rd-75006/4440,,32.98428665990172,-96.90836373339083,openstreetmap,https://www.openstreetmap.org/way/323485070
+way/343989577,SpeeDee Oil Change and Tune-up,body_shop,,East FM 1382,321,Cedar Hill,75104,TX,Dallas,+1-972-291-5413,,,32.594430100000004,-96.9383747,openstreetmap,https://www.openstreetmap.org/way/343989577
+way/344119078,Safelite AutoGlass,body_shop,,North Clark Road,408,Cedar Hill,75104,TX,Dallas,,,,32.596509826638986,-96.94206597664069,openstreetmap,https://www.openstreetmap.org/way/344119078
+way/344119996,Goodyear,body_shop,,,,,,TX,Dallas,,,,32.59350297513251,-96.9435395841922,openstreetmap,https://www.openstreetmap.org/way/344119996
+way/361441679,,body_shop,,Hickory Street,2511,,,TX,Dallas,,,,32.77536498892897,-96.78020308437546,openstreetmap,https://www.openstreetmap.org/way/361441679
+way/364584435,Kwik Kar Lube & Auto Repair,body_shop,,,,,,TX,Dallas,,,,32.976717428875496,-96.59417051724692,openstreetmap,https://www.openstreetmap.org/way/364584435
+way/364584437,Kwik Kar Lube & Auto Repair,body_shop,,,,,,TX,Dallas,,,,32.9765316,-96.59399945000003,openstreetmap,https://www.openstreetmap.org/way/364584437
+way/366893178,,body_shop,,,,,,TX,Dallas,,,,32.73577559798253,-97.0060787390644,openstreetmap,https://www.openstreetmap.org/way/366893178
+way/379973169,Hi Five Auto Care,body_shop,,West Belt Line Road,532,Richardson,75080,TX,Dallas,+1-972-744-0040,https://hifiveautocare.com/index.html,,32.95122480052715,-96.73806956500347,openstreetmap,https://www.openstreetmap.org/way/379973169
+way/393935426,Goodyear Shipman Tire,body_shop,,North Hampton Road,1601,DeSoto,75115,TX,Dallas,+1-972-298-7182,https://www.goodyear.com/,,32.6206224247833,-96.85749957053969,openstreetmap,https://www.openstreetmap.org/way/393935426
+way/396454200,,body_shop,,,,,,TX,Dallas,,,,32.708730617450755,-97.00204499098196,openstreetmap,https://www.openstreetmap.org/way/396454200
+way/404662098,Firestone Complete Auto Care,body_shop,,East Camp Wisdom Road,210,Duncanville,75116,TX,Dallas,+1-972-892-9206,,,32.661497376082615,-96.90424147275004,openstreetmap,https://www.openstreetmap.org/way/404662098
+way/421606112,,body_shop,,Denton Drive,9500,,,TX,Dallas,,,,32.84892675226741,-96.87479013239401,openstreetmap,https://www.openstreetmap.org/way/421606112
+way/424223802,Rider Auto Care,body_shop,,Old Denton Road,2540,,,TX,Dallas,,,,32.97983275671386,-96.90946774294433,openstreetmap,https://www.openstreetmap.org/way/424223802
+way/424396555,T&K Automotive Specialists,body_shop,,,,,,TX,Dallas,,,,32.9572034,-96.85351455,openstreetmap,https://www.openstreetmap.org/way/424396555
+way/424505255,Candrell Car Care,body_shop,,,,,,TX,Dallas,,,,32.98347465,-96.84295529999999,openstreetmap,https://www.openstreetmap.org/way/424505255
+way/424505264,Kwik Kar Lube & Tune,body_shop,,East Trinity Mills Road,3320,,75001,TX,Dallas,,,,32.986763975064456,-96.84125806848292,openstreetmap,https://www.openstreetmap.org/way/424505264
+way/424505271,Midas,body_shop,,,,,,TX,Dallas,,,,32.98372209999999,-96.84290389999997,openstreetmap,https://www.openstreetmap.org/way/424505271
+way/424505381,Auto Hans,body_shop,,Addison Road,15840,Addison,75001,TX,Dallas,+1 972 788 2043,https://www.autohans.com/,,32.964906024345915,-96.82935017355945,openstreetmap,https://www.openstreetmap.org/way/424505381
+way/424637792,Mid Cities Auto Glass,body_shop,,Midway Road,自動15302,Addison,75001,TX,Dallas,+1-972-220-8888,https://midcitiesautoglass.com,,32.95883141708967,-96.83813035386818,openstreetmap,https://www.openstreetmap.org/way/424637792
+way/425018280,Patriot Auto Repair,body_shop,,,,,,TX,Dallas,,,,32.95467749684904,-96.84513827510953,openstreetmap,https://www.openstreetmap.org/way/425018280
+way/425042578,,body_shop,,Gillis Road,14315,,,TX,Dallas,,,,32.94232071716116,-96.83448135193713,openstreetmap,https://www.openstreetmap.org/way/425042578
+way/427136447,,body_shop,,,,,,TX,Dallas,,,,32.92597910219275,-96.88202314762209,openstreetmap,https://www.openstreetmap.org/way/427136447
+way/427136526,Alan Auto Services,body_shop,,Josey Lane,14000,,,TX,Dallas,,,,32.93641126920812,-96.89016758324945,openstreetmap,https://www.openstreetmap.org/way/427136526
+way/427839364,,body_shop,,Inwood Road,14107,,,TX,Dallas,,,,32.937984050000004,-96.8258114,openstreetmap,https://www.openstreetmap.org/way/427839364
+way/429032026,Discount Auto & Tire Shop,body_shop,,Valley View Lane,2433,,75234,TX,Dallas,+19722474944,https://discountautoandtireshop.com/,,32.923756128215004,-96.89815807587836,openstreetmap,https://www.openstreetmap.org/way/429032026
+way/443160703,,body_shop,,West Mockingbird Lane,3552,,,TX,Dallas,,,,32.83550896397315,-96.8349256706055,openstreetmap,https://www.openstreetmap.org/way/443160703
+way/443160721,,body_shop,,Atwell Street,3316,,,TX,Dallas,,,,32.829937700546296,-96.83041334242809,openstreetmap,https://www.openstreetmap.org/way/443160721
+way/448884122,,body_shop,,,,,,TX,Dallas,,,,32.93233630109381,-96.8047628668641,openstreetmap,https://www.openstreetmap.org/way/448884122
+way/448894263,SpeeDee,body_shop,,Montfort Drive,14014,,,TX,Dallas,,,,32.93868205,-96.8135015,openstreetmap,https://www.openstreetmap.org/way/448894263
+way/448894288,Firestone,body_shop,,Montfort Drive,14010,,,TX,Dallas,,,,32.938396341610385,-96.8134018767883,openstreetmap,https://www.openstreetmap.org/way/448894288
+way/457256486,Christian Brothers Automotive,body_shop,,,,,,TX,Dallas,,,,32.910651104919026,-96.76781550248575,openstreetmap,https://www.openstreetmap.org/way/457256486
+way/463968525,The Original Lube & Tune,body_shop,,East Mockingbird Lane,6065,,,TX,Dallas,,,,32.83684476523331,-96.76173827499599,openstreetmap,https://www.openstreetmap.org/way/463968525
+way/463968543,,body_shop,,East Mockingbird Lane,5516,,,TX,Dallas,,,,32.836223950000004,-96.77283125000001,openstreetmap,https://www.openstreetmap.org/way/463968543
+way/463968597,Kwik Kar,body_shop,,Greenville Avenue,6424,,,TX,Dallas,,,,32.863085535342364,-96.7670391168336,openstreetmap,https://www.openstreetmap.org/way/463968597
+way/463968602,Mobil1 Lube Express,body_shop,,Greenville Avenue,6403,,,TX,Dallas,,,,32.862623521299,-96.76778439563333,openstreetmap,https://www.openstreetmap.org/way/463968602
+way/463968844,,body_shop,,East University Boulevard,5515,,,TX,Dallas,,,,32.84602547025629,-96.77256726468865,openstreetmap,https://www.openstreetmap.org/way/463968844
+way/464131095,Mustang Service Center,body_shop,,,3613,,,TX,Dallas,,,,32.79426906060487,-96.78306080905448,openstreetmap,https://www.openstreetmap.org/way/464131095
+way/464221865,Columbia Tire Center,body_shop,,Columbia Avenue,4803,,,TX,Dallas,,,,32.79473534538703,-96.76479861195543,openstreetmap,https://www.openstreetmap.org/way/464221865
+way/465038656,Rivian Service Center,body_shop,,Hawes Avenue,2512,Dallas,75235,TX,Dallas,,,,32.82940507448426,-96.84495195953131,openstreetmap,https://www.openstreetmap.org/way/465038656
+way/465040207,AutoNation Collision Center,body_shop,,Maple Avenue,6700,Dallas,75235,TX,Dallas,,,,32.830274298396105,-96.8457855867185,openstreetmap,https://www.openstreetmap.org/way/465040207
+way/465055735,,body_shop,,Lombardy Lane,2734,,,TX,Dallas,,,,32.866065610553115,-96.88005304642762,openstreetmap,https://www.openstreetmap.org/way/465055735
+way/465055961,Awesome Auto Body,body_shop,,Reeder Road,11571,Dallas,75229,TX,Dallas,,https://www.awesomeautobody.com,,32.90337454967427,-96.89644207575942,openstreetmap,https://www.openstreetmap.org/way/465055961
+way/465056711,,body_shop,,Harry Hines Boulevard,10525,,,TX,Dallas,,,,32.86748894104474,-96.88255177349296,openstreetmap,https://www.openstreetmap.org/way/465056711
+way/465060613,John Eagle Express Service,body_shop,,,,,,TX,Dallas,,,,32.82694492655963,-96.82366870860167,openstreetmap,https://www.openstreetmap.org/way/465060613
+way/465060679,Take 5 Oil Change,body_shop,,Inwood Road,3022,,,TX,Dallas,,,,32.82537589600524,-96.83121056519676,openstreetmap,https://www.openstreetmap.org/way/465060679
+way/465207198,,body_shop,,C F Hawn Freeway,7454,,,TX,Dallas,,,,32.72123331451999,-96.69371669134476,openstreetmap,https://www.openstreetmap.org/way/465207198
+way/465207225,,body_shop,,C F Hawn Freeway,7470,,,TX,Dallas,,,,32.720497840548546,-96.69307721447319,openstreetmap,https://www.openstreetmap.org/way/465207225
+way/465207235,,body_shop,,Elam Road,7511,,,TX,Dallas,,,,32.72011985,-96.69242024999998,openstreetmap,https://www.openstreetmap.org/way/465207235
+way/465207320,,body_shop,,C F Hawn Freeway,8360,,,TX,Dallas,,,,32.70931738291879,-96.67614324041678,openstreetmap,https://www.openstreetmap.org/way/465207320
+way/465207339,,body_shop,,Turin Drive,110,,,TX,Dallas,,,,32.7081166156363,-96.67431666336763,openstreetmap,https://www.openstreetmap.org/way/465207339
+way/465207342,,body_shop,,Turin Drive,110,,,TX,Dallas,,,,32.70796734623278,-96.67411326376198,openstreetmap,https://www.openstreetmap.org/way/465207342
+way/465207352,,body_shop,,C F Hawn Freeway,8618,,,TX,Dallas,,,,32.70668304239947,-96.67168854453178,openstreetmap,https://www.openstreetmap.org/way/465207352
+way/465220114,,body_shop,,Samuell Boulevard,3909,,,TX,Dallas,,,,32.7933502466334,-96.72579571641909,openstreetmap,https://www.openstreetmap.org/way/465220114
+way/465220156,,body_shop,,,,,,TX,Dallas,,,,32.79242801349128,-96.73937017678365,openstreetmap,https://www.openstreetmap.org/way/465220156
+way/465440110,,body_shop,,West Commerce Street,332,,,TX,Dallas,,,,32.77328935,-96.82872534999998,openstreetmap,https://www.openstreetmap.org/way/465440110
+way/465527108,Brazilian Auto Center,body_shop,,Dallas Fort Worth Turnpike,208,Dallas,75208,TX,Dallas,,,,32.76801215704372,-96.82535572825327,openstreetmap,https://www.openstreetmap.org/way/465527108
+way/465674449,,body_shop,,C F Hawn Freeway,7717,,,TX,Dallas,,,,32.71662227226563,-96.68976247702788,openstreetmap,https://www.openstreetmap.org/way/465674449
+way/465674482,,body_shop,,C F Hawn Freeway,7841,,,TX,Dallas,,,,32.71526160807258,-96.68791369304996,openstreetmap,https://www.openstreetmap.org/way/465674482
+way/465679479,,body_shop,,North MacArthur Boulevard,9975,,,TX,Dallas,,,,32.94007038782784,-96.9527653454174,openstreetmap,https://www.openstreetmap.org/way/465679479
+way/465679840,Kwik Kar Valley Ranch,body_shop,,North MacArthur Boulevard,9451,,,TX,Dallas,+1-972-831-1040,https://valleyranchkwik.com/,,32.93398651554796,-96.95269091804161,openstreetmap,https://www.openstreetmap.org/way/465679840
+way/465680198,,body_shop,,South Macarthur Boulevard,825,,,TX,Dallas,,,,32.95075584110135,-96.9585484601642,openstreetmap,https://www.openstreetmap.org/way/465680198
+way/465693247,,body_shop,,St Francis Avenue,4025,,,TX,Dallas,,,,32.79295294196817,-96.69169227060057,openstreetmap,https://www.openstreetmap.org/way/465693247
+way/465714915,,body_shop,,South Beacon Street,402,,,TX,Dallas,,,,32.79943166329243,-96.753648493048,openstreetmap,https://www.openstreetmap.org/way/465714915
+way/465715625,Classic Oil & Lube,body_shop,,South Beacon Street,1110,,,TX,Dallas,+1 214-821-8955,https://classic-self-services.edan.io/,,32.794549699839344,-96.74773700208316,openstreetmap,https://www.openstreetmap.org/way/465715625
+way/465726579,Valvoline,body_shop,,Abrams Parkway,2001,,,TX,Dallas,,,,32.814038107096124,-96.75322572507461,openstreetmap,https://www.openstreetmap.org/way/465726579
+way/466405629,Valvoline,body_shop,,,,,,TX,Dallas,,https://store.vioc.com/tx/dallas/oil-change-070163.html,,32.7357907245134,-96.85638233373672,openstreetmap,https://www.openstreetmap.org/way/466405629
+way/466408981,,body_shop,,Lemmon Avenue,5020,,,TX,Dallas,,,,32.82399480584255,-96.81903505709884,openstreetmap,https://www.openstreetmap.org/way/466408981
+way/466454164,King Auto Repair,body_shop,,,,,,TX,Dallas,,,,32.806622398781165,-96.6819791363324,openstreetmap,https://www.openstreetmap.org/way/466454164
+way/466454480,Budget Auto & Bodyshop,body_shop,,,,,,TX,Dallas,,,,32.80314273855505,-96.68154398594811,openstreetmap,https://www.openstreetmap.org/way/466454480
+way/466454491,The Brother's Mufflers,body_shop,,North Buckner Boulevard,3615,,,TX,Dallas,,,,32.80235776942232,-96.68323530608008,openstreetmap,https://www.openstreetmap.org/way/466454491
+way/466455062,S&S Auto Service,body_shop,,North Buckner Boulevard,2846,,,TX,Dallas,,,,32.81093454417398,-96.68449036266806,openstreetmap,https://www.openstreetmap.org/way/466455062
+way/466458573,,body_shop,,Ferguson Road,8601,,,TX,Dallas,,,,32.81229458525927,-96.70124341909664,openstreetmap,https://www.openstreetmap.org/way/466458573
+way/466465156,Dallas Auto Sports,body_shop,,Garland Road,8912,,,TX,Dallas,,,,32.826208715691415,-96.71066180411579,openstreetmap,https://www.openstreetmap.org/way/466465156
+way/466465231,Kwik Kar Lube & Tube,body_shop,,Garland Road,8810,,,TX,Dallas,,,,32.825437788426484,-96.71160389251676,openstreetmap,https://www.openstreetmap.org/way/466465231
+way/466514863,R & J Auto,body_shop,,South Great Trinity Forest Way,7071,Dallas,75217,TX,Dallas,,,,32.713587312880115,-96.70065047201068,openstreetmap,https://www.openstreetmap.org/way/466514863
+way/466533281,,body_shop,,,,,,TX,Dallas,,,,32.73451926988167,-96.6696141091235,openstreetmap,https://www.openstreetmap.org/way/466533281
+way/466536237,Pro Quick Lube,body_shop,,North Westmoreland Road,1020,,,TX,Dallas,,,,32.75481277527355,-96.87372315590638,openstreetmap,https://www.openstreetmap.org/way/466536237
+way/466701966,Sabina's Auto Repair,body_shop,,,,,,TX,Dallas,+1 214-634-8112,,,32.77767801019769,-96.85694825039408,openstreetmap,https://www.openstreetmap.org/way/466701966
+way/466702178,Salazar Muffler & Truck Repar,body_shop,,Chalk Hill Road,2323,,,TX,Dallas,+1 214-761-9082,,,32.771844623795026,-96.90433244709502,openstreetmap,https://www.openstreetmap.org/way/466702178
+way/466712586,,body_shop,,,,,,TX,Dallas,,,,32.73693177647692,-96.8906456541943,openstreetmap,https://www.openstreetmap.org/way/466712586
+way/466712691,,body_shop,,,,,,TX,Dallas,,,,32.73959635074457,-96.88043941529999,openstreetmap,https://www.openstreetmap.org/way/466712691
+way/466725430,,body_shop,,,,,,TX,Dallas,,,,32.74611821335062,-96.9131130168063,openstreetmap,https://www.openstreetmap.org/way/466725430
+way/466976843,,body_shop,,West Northwest Highway,3111,,,TX,Dallas,,,,32.85538027530992,-96.86753214930394,openstreetmap,https://www.openstreetmap.org/way/466976843
+way/466984104,,body_shop,,Hargrove Drive,9400,,,TX,Dallas,,,,32.860232337565016,-96.86279991058342,openstreetmap,https://www.openstreetmap.org/way/466984104
+way/466984114,,body_shop,,West Northwest Highway,3537,,,TX,Dallas,,,,32.85942145,-96.8609801,openstreetmap,https://www.openstreetmap.org/way/466984114
+way/466984117,,body_shop,,West Northwest Highway,3529,,,TX,Dallas,,,,32.8592148276977,-96.86124110104907,openstreetmap,https://www.openstreetmap.org/way/466984117
+way/466984118,,body_shop,,Oradell Lane,3140,,,TX,Dallas,,,,32.85915537270865,-96.86525551982022,openstreetmap,https://www.openstreetmap.org/way/466984118
+way/466984133,,body_shop,,West Northwest Highway,3421,,,TX,Dallas,,,,32.85840320140914,-96.8621173300517,openstreetmap,https://www.openstreetmap.org/way/466984133
+way/466984138,,body_shop,,Sheila Lane,3350,,,TX,Dallas,,,,32.857881594308175,-96.86379782460205,openstreetmap,https://www.openstreetmap.org/way/466984138
+way/467010291,,body_shop,,,,,,TX,Dallas,,,,32.71436633031161,-96.82996999419846,openstreetmap,https://www.openstreetmap.org/way/467010291
+way/467014938,,body_shop,,,,,,TX,Dallas,,,,32.71342920495307,-96.81116658231612,openstreetmap,https://www.openstreetmap.org/way/467014938
+way/467014948,,body_shop,,,,,,TX,Dallas,,,,32.713413991631455,-96.82214848606677,openstreetmap,https://www.openstreetmap.org/way/467014948
+way/467014951,,body_shop,,,,,,TX,Dallas,,,,32.713376483006705,-96.81964971424946,openstreetmap,https://www.openstreetmap.org/way/467014951
+way/467049384,,body_shop,,,,,,TX,Dallas,,,,32.70082505,-96.79747504999999,openstreetmap,https://www.openstreetmap.org/way/467049384
+way/467216994,,body_shop,,,,,,TX,Dallas,,,,32.7237462,-96.89110945,openstreetmap,https://www.openstreetmap.org/way/467216994
+way/467217025,,body_shop,,,,,,TX,Dallas,,,,32.72255087679137,-96.89114972580832,openstreetmap,https://www.openstreetmap.org/way/467217025
+way/467264966,,body_shop,,South Hampton Road,4331,,,TX,Dallas,,,,32.68999544999999,-96.85750144999999,openstreetmap,https://www.openstreetmap.org/way/467264966
+way/467279165,Petriks #3 Auto Clinic,body_shop,,North Main Street,730,,,TX,Dallas,,,,32.66079575126206,-96.9065816261595,openstreetmap,https://www.openstreetmap.org/way/467279165
+way/467279220,,body_shop,,,,,,TX,Dallas,,,,32.659887197812054,-96.90619639458066,openstreetmap,https://www.openstreetmap.org/way/467279220
+way/467279300,Duncanville Automotive Services,body_shop,,,,,,TX,Dallas,,,,32.65775912826295,-96.90677556808173,openstreetmap,https://www.openstreetmap.org/way/467279300
+way/467283731,,body_shop,,West Camp Wisdom Road,3407,,,TX,Dallas,,,,32.663005500164786,-96.87591830647997,openstreetmap,https://www.openstreetmap.org/way/467283731
+way/467283792,Firestone,body_shop,,West Camp Wisdom Road,3720,Dallas,75237,TX,Dallas,,,,32.661391590657075,-96.88058391806203,openstreetmap,https://www.openstreetmap.org/way/467283792
+way/467534676,Dennis Road Automotive,body_shop,,Dennis Road,11155,,,TX,Dallas,,https://www.dennisroadautomotive.com/,,32.90078005000001,-96.8816639,openstreetmap,https://www.openstreetmap.org/way/467534676
+way/467534842,Take 5 Oil Change,body_shop,,Forest Lane,3540,,,TX,Dallas,,,,32.909206682921756,-96.8603656219334,openstreetmap,https://www.openstreetmap.org/way/467534842
+way/467534855,,body_shop,,Forest Lane,3082,,,TX,Dallas,,,,32.909297342472506,-96.87301314867518,openstreetmap,https://www.openstreetmap.org/way/467534855
+way/467534863,Pep Boys,body_shop,,,,,,TX,Dallas,,,,32.90900892451064,-96.87650201423305,openstreetmap,https://www.openstreetmap.org/way/467534863
+way/467536469,Kwik Kar,body_shop,,Inwood Road,12170,,,TX,Dallas,,,,32.91408937495967,-96.81789079271428,openstreetmap,https://www.openstreetmap.org/way/467536469
+way/467536567,Texaco,body_shop,,Inwood Road,11804,,,TX,Dallas,,,,32.90992478196575,-96.81803455351384,openstreetmap,https://www.openstreetmap.org/way/467536567
+way/468032125,Complete Auto Repair,body_shop,,Gus Thomasson Road,4700,Mesquite,75150,TX,Dallas,,,,32.82637190403559,-96.6490648155261,openstreetmap,https://www.openstreetmap.org/way/468032125
+way/468042545,GM Auto Care,body_shop,,Ferguson Road,10861,,,TX,Dallas,,,,32.84420281450865,-96.66312415445537,openstreetmap,https://www.openstreetmap.org/way/468042545
+way/468042796,Caliber Collision,body_shop,,Self Plaza Drive,12101,Dallas,75218,TX,Dallas,,,,32.8691790489467,-96.67129002775337,openstreetmap,https://www.openstreetmap.org/way/468042796
+way/468043053,,body_shop,,McCree Road,12124,,,TX,Dallas,,,,32.865426552678905,-96.67625608392858,openstreetmap,https://www.openstreetmap.org/way/468043053
+way/468043073,Meineke,body_shop,,East Northwest Highway,11613,,,TX,Dallas,,,,32.8647163,-96.67918790000002,openstreetmap,https://www.openstreetmap.org/way/468043073
+way/468043100,Crazy Customs,body_shop,,East Northwest Highway,11540,,,TX,Dallas,,https://www.crazycustoms.com/,,32.86342279784762,-96.68055024265722,openstreetmap,https://www.openstreetmap.org/way/468043100
+way/468090694,Compton Automotive,body_shop,,Garland Road,10333,,,TX,Dallas,,,,32.84219116569023,-96.69249859523686,openstreetmap,https://www.openstreetmap.org/way/468090694
+way/468090768,Only 4 Complete Auto Care,body_shop,,Garland Road,10222,,,TX,Dallas,,,,32.840252753123266,-96.69352896585015,openstreetmap,https://www.openstreetmap.org/way/468090768
+way/468090925,Powell Paint & Body,collision_repair,,Naylor Street,1518,,,TX,Dallas,,,,32.83456948210719,-96.69070180229139,openstreetmap,https://www.openstreetmap.org/way/468090925
+way/468091151,J. Fuentes Auto Service,body_shop,,Lochwood Boulevard,11360,,,TX,Dallas,,,,32.85021942229784,-96.68893006874899,openstreetmap,https://www.openstreetmap.org/way/468091151
+way/468091422,East Dallas Automotive,body_shop,,Garland Road,10429,,,TX,Dallas,,https://www.eastdallasautomotive.com/,,32.8428783030296,-96.69161665704333,openstreetmap,https://www.openstreetmap.org/way/468091422
+way/468095469,NorthLake Automotive,body_shop,,Shoreview Road,10150,,,TX,Dallas,+1 214-341-3773,https://www.northlake-automotive.com/,northlakeauto7@att.net,32.865605062167276,-96.71157640259945,openstreetmap,https://www.openstreetmap.org/way/468095469
+way/468095499,City Tires & Mechanic,body_shop,,East Northwest Highway,10501,,,TX,Dallas,,,,32.864605093294664,-96.70349251134223,openstreetmap,https://www.openstreetmap.org/way/468095499
+way/468095531,Highlands Auto Center,body_shop,,East Northwest Highway,10524,,,TX,Dallas,,,,32.86395484439975,-96.70264859555017,openstreetmap,https://www.openstreetmap.org/way/468095531
+way/468095534,Rusty Wallis Collision,collision_repair,,East Northwest Highway,11310,,,TX,Dallas,,,,32.86362360150146,-96.68424327551489,openstreetmap,https://www.openstreetmap.org/way/468095534
+way/468095664,Service King,collision_repair,,Estate Lane,10841,Dallas,75238,TX,Dallas,,,,32.88317936636028,-96.6975304995753,openstreetmap,https://www.openstreetmap.org/way/468095664
+way/468095784,Take 5 Oil Change,body_shop,,Plano Road,9707,,,TX,Dallas,,,,32.87928120090022,-96.70079099796766,openstreetmap,https://www.openstreetmap.org/way/468095784
+way/468103669,,body_shop,,Skillman Street,9555,,,TX,Dallas,,,,32.90705252565416,-96.71021350822372,openstreetmap,https://www.openstreetmap.org/way/468103669
+way/468110356,,body_shop,,,,,,TX,Dallas,,,,32.90991578066294,-96.71749462400123,openstreetmap,https://www.openstreetmap.org/way/468110356
+way/468118303,Richland Towing & Auto Repair,body_shop,,LBJ Freeway,9301,,,TX,Dallas,,,,32.91440385,-96.7383822,openstreetmap,https://www.openstreetmap.org/way/468118303
+way/468118319,Kwik Kar,body_shop,,Greenville Avenue,12220,Dallas,75243,TX,Dallas,,,,32.91400581461867,-96.74401796537396,openstreetmap,https://www.openstreetmap.org/way/468118319
+way/468132973,SunAuto Tire & Service,body_shop,,North Central Expressway,11648,,,TX,Dallas,,,,32.90790719875579,-96.76805325100382,openstreetmap,https://www.openstreetmap.org/way/468132973
+way/468418938,Firestone,body_shop,,East Northwest Highway,6615,Dallas,75231,TX,Dallas,,,,32.85641405153802,-96.74586372278388,openstreetmap,https://www.openstreetmap.org/way/468418938
+way/468418942,Midas,body_shop,,East Northwest Highway,6629,Dallas,75231,TX,Dallas,,,,32.85635186064015,-96.7454199774816,openstreetmap,https://www.openstreetmap.org/way/468418942
+way/468764655,,body_shop,,,,,,TX,Dallas,,,,32.73395172062865,-96.6735636988797,openstreetmap,https://www.openstreetmap.org/way/468764655
+way/468764746,,body_shop,,,,,,TX,Dallas,,,,32.73328364716681,-96.68076447823745,openstreetmap,https://www.openstreetmap.org/way/468764746
+way/468812995,Auto Clinic and Full Service Car Wash,body_shop,,Mountain Creek Parkway,7539,Dallas,75249,TX,Dallas,,,,32.63312518130713,-96.94467084303703,openstreetmap,https://www.openstreetmap.org/way/468812995
+way/468820201,,body_shop,,South Hampton Road,8551,,,TX,Dallas,,,,32.64382135,-96.85764085,openstreetmap,https://www.openstreetmap.org/way/468820201
+way/468824938,,body_shop,,East Ann Arbor Avenue,727,,,TX,Dallas,,,,32.69161068372711,-96.81343865690543,openstreetmap,https://www.openstreetmap.org/way/468824938
+way/468824993,,body_shop,,,,,,TX,Dallas,,,,32.6825032822187,-96.80252218141509,openstreetmap,https://www.openstreetmap.org/way/468824993
+way/468838869,,body_shop,,,,,,TX,Dallas,,,,32.71615220836693,-96.77834262539041,openstreetmap,https://www.openstreetmap.org/way/468838869
+way/469110200,,body_shop,,Elam Road,10832,,,TX,Dallas,,,,32.71915424452623,-96.63903415560623,openstreetmap,https://www.openstreetmap.org/way/469110200
+way/469110218,,body_shop,,,,,,TX,Dallas,,,,32.719283853985786,-96.69445089295691,openstreetmap,https://www.openstreetmap.org/way/469110218
+way/469111592,,body_shop,,C F Hawn Freeway,8365,,,TX,Dallas,,,,32.70847293660211,-96.67705619117002,openstreetmap,https://www.openstreetmap.org/way/469111592
+way/469111593,,body_shop,,C F Hawn Freeway,8365,,,TX,Dallas,,,,32.70829835649319,-96.67715635451803,openstreetmap,https://www.openstreetmap.org/way/469111593
+way/469111594,,body_shop,,C F Hawn Freeway,8371,,,TX,Dallas,,,,32.70817058658599,-96.6767253502714,openstreetmap,https://www.openstreetmap.org/way/469111594
+way/469111595,,body_shop,,C F Hawn Freeway,8371,,,TX,Dallas,,,,32.70819611761998,-96.67699660827635,openstreetmap,https://www.openstreetmap.org/way/469111595
+way/469111612,,body_shop,,C F Hawn Freeway,8525,,,TX,Dallas,,,,32.706008510545004,-96.67347476332921,openstreetmap,https://www.openstreetmap.org/way/469111612
+way/469111617,,body_shop,,C F Hawn Freeway,8613,,,TX,Dallas,,,,32.70564029105002,-96.67272431971467,openstreetmap,https://www.openstreetmap.org/way/469111617
+way/469111618,,body_shop,,C F Hawn Freeway,8613,,,TX,Dallas,,,,32.70547798388481,-96.67267724029631,openstreetmap,https://www.openstreetmap.org/way/469111618
+way/469117016,,body_shop,,North MacArthur Boulevard,8450,,,TX,Dallas,,,,32.92214669566196,-96.95671831260844,openstreetmap,https://www.openstreetmap.org/way/469117016
+way/469118314,Valvoline Instant Oil Change,body_shop,,MacArthur Boulevard,7970,,,TX,Dallas,,,,32.91817361791552,-96.95800940320458,openstreetmap,https://www.openstreetmap.org/way/469118314
+way/470754422,Brakes Plus,body_shop,,Alexis Drive,6161,Dallas,75254,TX,Dallas,,https://www.brakesplus.com/stores/dallas/tx/0341/,,32.95026323735376,-96.79968022506907,openstreetmap,https://www.openstreetmap.org/way/470754422
+way/470754430,Take 5 Oil Change,body_shop,,Belt Line Road,6190,Dallas,75254,TX,Dallas,,https://www.take5.com/locations/oil-change/texas/dallas/30067/,,32.950118129277286,-96.7993915080143,openstreetmap,https://www.openstreetmap.org/way/470754430
+way/471129704,,body_shop,,C F Hawn Freeway,8815,,,TX,Dallas,,,,32.70323231321163,-96.66763192413977,openstreetmap,https://www.openstreetmap.org/way/471129704
+way/471129706,,body_shop,,C F Hawn Freeway,8815,,,TX,Dallas,,,,32.70309139016783,-96.6678664848662,openstreetmap,https://www.openstreetmap.org/way/471129706
+way/471133221,Mingo's Auto Body Shop,body_shop,,West Lawson Road,411,Dallas,75253,TX,Dallas,,,,32.695965257318335,-96.57940808433065,openstreetmap,https://www.openstreetmap.org/way/471133221
+way/471155105,,body_shop,,,,,,TX,Dallas,,,,32.678725416616594,-96.61108099887653,openstreetmap,https://www.openstreetmap.org/way/471155105
+way/471155283,Mago's Trucking and Tires,body_shop,,C F Hawn Freeway,13930,Dallas,75253,TX,Dallas,,,,32.6734111954941,-96.59831527348632,openstreetmap,https://www.openstreetmap.org/way/471155283
+way/471511814,Trowell & Turner Automotive,body_shop,,Regal Row,1964,Dallas,75235,TX,Dallas,,,,32.83660559459631,-96.86660926176155,openstreetmap,https://www.openstreetmap.org/way/471511814
+way/495947102,Firestone,body_shop,,,,,,TX,Dallas,,,,32.967395054700766,-96.6077521387547,openstreetmap,https://www.openstreetmap.org/way/495947102
+way/495947112,National Tire and Battery,body_shop,,State Highway 78,5420,Sachse,75048,TX,Dallas,,https://www.ntb.com/store/tx/sachse/5420-highway-78-75048/4512,,32.97140445436598,-96.60214482450817,openstreetmap,https://www.openstreetmap.org/way/495947112
+way/510290367,10 Minute Oil Change,body_shop,,,,,,TX,Dallas,,,,32.64984497493955,-96.92529410968078,openstreetmap,https://www.openstreetmap.org/way/510290367
+way/528247603,Take 5 Oil Change,body_shop,,Forest Lane,7817,,,TX,Dallas,,,,32.90962274296138,-96.77125645104312,openstreetmap,https://www.openstreetmap.org/way/528247603
+way/542935610,Geo's Import Auto Repair,body_shop,,Dalworth Drive,843,Mesquite,75149,TX,Dallas,,,,32.769921999999994,-96.60946745000001,openstreetmap,https://www.openstreetmap.org/way/542935610
+way/567215460,Christensen Tire & Automotive,body_shop,,East Belt Line Road,1407,Richardson,75081,TX,Dallas,+1-972-234-8852,https://www.christensentire.com/,,32.946058690974525,-96.69909298719031,openstreetmap,https://www.openstreetmap.org/way/567215460
+way/583555028,Christian Brothers Automotive,body_shop,,,,,,TX,Dallas,,,,32.59108824167152,-96.9435761359336,openstreetmap,https://www.openstreetmap.org/way/583555028
+way/587038335,Best in Show Collision Repair Center,body_shop,,West Miller Road,3533,Garland,75041,TX,Dallas,,,,32.89487550897475,-96.68445686485069,openstreetmap,https://www.openstreetmap.org/way/587038335
+way/594028427,Bengal Automotive,collision_repair,,Bengal Street,4814,Dallas,75235,TX,Dallas,+1-214-902-0952,https://www.bengalautomotive.com/,,32.81185218333343,-96.83027524987783,openstreetmap,https://www.openstreetmap.org/way/594028427
+way/597876718,Northrich Automotive,body_shop,,Executive Drive West,1315,Richardson,75081,TX,Dallas,,https://www.northrichauto.com/,,32.96331165,-96.7125504,openstreetmap,https://www.openstreetmap.org/way/597876718
+way/598172759,Arapaho Sticker and Auto Repair,body_shop,,,,,,TX,Dallas,,,,32.962804235308816,-96.74777214091422,openstreetmap,https://www.openstreetmap.org/way/598172759
+way/598175997,Christensen Tire & Automotive,body_shop,,East Arapaho Road,2161,Richardson,75081,TX,Dallas,+1-972-437-9677,,christensentire1@msn.com,32.96096132998005,-96.6834963450347,openstreetmap,https://www.openstreetmap.org/way/598175997
+way/625657971,Firestone,body_shop,,,,,,TX,Dallas,,,,32.910893423105904,-96.85550917090278,openstreetmap,https://www.openstreetmap.org/way/625657971
+way/640566562,Mesquite Car Care,body_shop,,Motley Drive,2933,Mesquite,75150,TX,Dallas,,,,32.80336256871859,-96.64755292027522,openstreetmap,https://www.openstreetmap.org/way/640566562
+way/640596238,Kiwk Kar Lube & Tune,body_shop,,Oates Drive,2300,Mesquite,75150,TX,Dallas,,,,32.83341356826758,-96.63394636665052,openstreetmap,https://www.openstreetmap.org/way/640596238
+way/640645289,Big Tex Auto Repair,body_shop,,US Highway 80 East,3505,Mesquite,75150,TX,Dallas,,,,32.79310293282925,-96.65205373718989,openstreetmap,https://www.openstreetmap.org/way/640645289
+way/640645315,Take 5 Oil Change,body_shop,,North Town East Boulevard,2214,Mesquite,75150,TX,Dallas,,,,32.810667793400974,-96.63490264939438,openstreetmap,https://www.openstreetmap.org/way/640645315
+way/640645336,M & E Auto Service,body_shop,,Tradewind Drive,2101,Mesquite,75150,TX,Dallas,,,,32.79529479536489,-96.65190675394479,openstreetmap,https://www.openstreetmap.org/way/640645336
+way/640645362,Guzy's Automotive,body_shop,,Motley Drive,2728,Mesquite,75150,TX,Dallas,,,,32.80203017453011,-96.64507185538932,openstreetmap,https://www.openstreetmap.org/way/640645362
+way/640645522,Town East Ford Collision,body_shop,,North Mesquite Drive,2811,Mesquite,75150,TX,Dallas,,,,32.803924588305364,-96.62902844004256,openstreetmap,https://www.openstreetmap.org/way/640645522
+way/640645656,Quick Lane at Town East Ford,body_shop,,Lyndon B Johnson Freeway,18411,Mesquite,75150,TX,Dallas,,,,32.80502037202981,-96.62913806025614,openstreetmap,https://www.openstreetmap.org/way/640645656
+way/640650630,Safelite AutoGlass,body_shop,,North Town East Boulevard,2131,Mesquite,75150,TX,Dallas,,,,32.811758999999995,-96.633666,openstreetmap,https://www.openstreetmap.org/way/640650630
+way/640651178,National Tire and Battery,body_shop,,Towne Crossing Boulevard,3619,Mesquite,75150,TX,Dallas,,https://www.ntb.com/store/tx/mesquite/3619-towne-crossing-blvd-75150/4495,,32.81412757204885,-96.62950500710039,openstreetmap,https://www.openstreetmap.org/way/640651178
+way/640651634,Midas,body_shop,,Gus Thomasson Road,3548,Mesquite,75150,TX,Dallas,,,,32.81301752110963,-96.63443378934149,openstreetmap,https://www.openstreetmap.org/way/640651634
+way/640695323,Mesquite Collision Center,body_shop,,US Highway 80,1422,Mesquite,75149,TX,Dallas,,,,32.791794499999995,-96.61781850000001,openstreetmap,https://www.openstreetmap.org/way/640695323
+way/640695374,AZ Car Care,body_shop,,North Galloway Avenue,2003,Mesquite,75149,TX,Dallas,,,,32.79082950893099,-96.6112924390213,openstreetmap,https://www.openstreetmap.org/way/640695374
+way/640695959,Automotive Plus,body_shop,,US Highway 80,1308,Mesquite,75149,TX,Dallas,,,,32.79196929402516,-96.61547341047807,openstreetmap,https://www.openstreetmap.org/way/640695959
+way/640948453,Take 5 Oil Change,body_shop,,,,,,TX,Dallas,,,,32.800867,-96.97618399999998,openstreetmap,https://www.openstreetmap.org/way/640948453
+way/643448912,Firestone,body_shop,,North MacArthur Boulevard,5410,Irving,75038,TX,Dallas,,,,32.8841518,-96.96349199999999,openstreetmap,https://www.openstreetmap.org/way/643448912
+way/645152238,Take 5 Oil Change,body_shop,,,,,,TX,Dallas,,,,32.9148326,-96.64842469999999,openstreetmap,https://www.openstreetmap.org/way/645152238
+way/645169936,,body_shop,,,,,,TX,Dallas,,,,32.911333794048296,-96.6362884681942,openstreetmap,https://www.openstreetmap.org/way/645169936
+way/645319835,Take 5 Oil Change,body_shop,,Forest Lane,4555,Garland,75042,TX,Dallas,,,,32.90946575,-96.7001581,openstreetmap,https://www.openstreetmap.org/way/645319835
+way/645359112,HVC Auto Service,body_shop,,West Oates Road,525,Garland,75043,TX,Dallas,,,,32.84795122478132,-96.61836183005019,openstreetmap,https://www.openstreetmap.org/way/645359112
+way/645379283,,body_shop,,,,,,TX,Dallas,,,,32.8983376756532,-96.63661235276805,openstreetmap,https://www.openstreetmap.org/way/645379283
+way/645379626,Guerrero Auto Repair,body_shop,,,,,,TX,Dallas,,,,32.90612275462107,-96.63622593881355,openstreetmap,https://www.openstreetmap.org/way/645379626
+way/645412843,,body_shop,,,,,,TX,Dallas,,,,32.9233771976149,-96.63133797519893,openstreetmap,https://www.openstreetmap.org/way/645412843
+way/645506803,Fix & Drive Auto & Tires,body_shop,,Bruton Road,1630,Mesquite,75149,TX,Dallas,,,,32.74828646055393,-96.62218746747797,openstreetmap,https://www.openstreetmap.org/way/645506803
+way/646651392,MAACO,collision_repair,,,,,,TX,Dallas,,,,32.84018504785677,-96.97555039262754,openstreetmap,https://www.openstreetmap.org/way/646651392
+way/646651411,Metro VW,body_shop,,,,,,TX,Dallas,,,,32.8393205,-96.9758705,openstreetmap,https://www.openstreetmap.org/way/646651411
+way/646972088,Kwik Kar,body_shop,,,,,,TX,Dallas,,,,32.84712535,-96.9918481,openstreetmap,https://www.openstreetmap.org/way/646972088
+way/649718903,Brothers Muffler & Radiator Shop,body_shop,,West Irving Boulevard,1700,Irving,75061,TX,Dallas,,,,32.82270985485816,-96.96748104677039,openstreetmap,https://www.openstreetmap.org/way/649718903
+way/652063585,Firestone,body_shop,,West Buckingham Road,4570,Garland,75042,TX,Dallas,,,,32.93082977337565,-96.70245081310125,openstreetmap,https://www.openstreetmap.org/way/652063585
+way/652868678,Firestone,body_shop,,,,,,TX,Dallas,,,,32.60793628906063,-96.82482037705381,openstreetmap,https://www.openstreetmap.org/way/652868678
+way/652961052,SpeeDee Oil Change & Auto Service,body_shop,,North Galloway Avenue,2412,Mesquite,75150,TX,Dallas,,,,32.79843516103367,-96.61134307404323,openstreetmap,https://www.openstreetmap.org/way/652961052
+way/653802685,,body_shop,,,,,,TX,Dallas,,,,32.9085145,-96.63016050000002,openstreetmap,https://www.openstreetmap.org/way/653802685
+way/653802686,,body_shop,,,,,,TX,Dallas,,,,32.9086077797481,-96.63046186226944,openstreetmap,https://www.openstreetmap.org/way/653802686
+way/655039624,Mago's Brake & Tire,body_shop,,,,,,TX,Dallas,,,,32.879106500000006,-96.65574999999998,openstreetmap,https://www.openstreetmap.org/way/655039624
+way/659135637,Top Auto Care & Tires,body_shop,,,,,,TX,Dallas,,,,32.893785,-96.6100655,openstreetmap,https://www.openstreetmap.org/way/659135637
+way/659169263,Meineke,body_shop,,,,,,TX,Dallas,,,,32.8469445645139,-96.59650810475472,openstreetmap,https://www.openstreetmap.org/way/659169263
+way/660743101,Creekside Automotive,body_shop,,,,,,TX,Dallas,,,,32.907157999999995,-96.57356090000002,openstreetmap,https://www.openstreetmap.org/way/660743101
+way/660750436,Firestone,body_shop,,Lakeview Parkway,3604,Rowlett,75088,TX,Dallas,,,,32.907136223448354,-96.56660095765633,openstreetmap,https://www.openstreetmap.org/way/660750436
+way/661278191,Alex Auto Repair & Tire Services,body_shop,,Millie Drive,2080,Mesquite,75149,TX,Dallas,,,,32.79165375,-96.63665355,openstreetmap,https://www.openstreetmap.org/way/661278191
+way/663233274,Elias Body Shop,body_shop,,South Sam Houston Road,712,Mesquite,75149,TX,Dallas,+1-972-289-0101,,,32.761907431837486,-96.64362376654246,openstreetmap,https://www.openstreetmap.org/way/663233274
+way/663331827,AutoSense,body_shop,,Gross Road,327,Mesquite,75149,TX,Dallas,,,,32.77213726584883,-96.6149228045711,openstreetmap,https://www.openstreetmap.org/way/663331827
+way/663332860,Philips Autos,body_shop,,North Galloway Avenue,211,Mesquite,75149,TX,Dallas,,,,32.7682815,-96.5998202,openstreetmap,https://www.openstreetmap.org/way/663332860
+way/664269031,Perfection Auto Hail Repair,body_shop,,,,,,TX,Dallas,,,,32.60668830000001,-96.82217675000001,openstreetmap,https://www.openstreetmap.org/way/664269031
+way/664269035,MAACO,collision_repair,,,,,,TX,Dallas,,,,32.6058628,-96.82170995,openstreetmap,https://www.openstreetmap.org/way/664269035
+way/666164231,Jon's Break and Muffler,body_shop,,Rowlett Road,5618,Rowlett,75088,TX,Dallas,,https://jonsbrake-muffler.com/,,32.911089,-96.56921790000001,openstreetmap,https://www.openstreetmap.org/way/666164231
+way/667339791,Carter Automotive Repair Service,body_shop,,East Main Street,201,Mesquite,75149,TX,Dallas,,,,32.76692624387201,-96.59677162654313,openstreetmap,https://www.openstreetmap.org/way/667339791
+way/667339812,Jiffy Lube,body_shop,,South Galloway Avenue,110,Mesquite,75149,TX,Dallas,,,,32.76655250258403,-96.59895097195586,openstreetmap,https://www.openstreetmap.org/way/667339812
+way/667339818,Dwight & Don's Auto Care,body_shop,,North Galloway Avenue,100,Mesquite,75149,TX,Dallas,,,,32.76698128082589,-96.59870199131116,openstreetmap,https://www.openstreetmap.org/way/667339818
+way/667339822,Firestone,body_shop,,East Davis Street,120,Mesquite,75149,TX,Dallas,,,,32.765812999999994,-96.59822194999998,openstreetmap,https://www.openstreetmap.org/way/667339822
+way/667339831,Ferry's Aluminum Repair,body_shop,,East Davis Street,112,Mesquite,75149,TX,Dallas,,,,32.76597110000001,-96.59853389999999,openstreetmap,https://www.openstreetmap.org/way/667339831
+way/667339940,Kwik Kar Lube & Tune,body_shop,,South Belt Line Road,1430,Mesquite,75149,TX,Dallas,,,,32.7471475,-96.59609610000001,openstreetmap,https://www.openstreetmap.org/way/667339940
+way/667581480,Take 5 Oil Change,body_shop,,West Belt Line Road,105,Cedar Hill,75104,TX,Dallas,,,,32.5902823,-96.94386330000002,openstreetmap,https://www.openstreetmap.org/way/667581480
+way/669789464,Firestone,body_shop,,North Galloway Avenue,2221,Mesquite,75150,TX,Dallas,,,,32.79584230833478,-96.61220194635422,openstreetmap,https://www.openstreetmap.org/way/669789464
+way/669789465,Pep Boys,body_shop,,North Galloway Avenue,2317,Mesquite,75150,TX,Dallas,,,,32.79663273938069,-96.61242344163303,openstreetmap,https://www.openstreetmap.org/way/669789465
+way/669789469,Crash Champions,collision_repair,,US Highway 80,1215,Mesquite,75150,TX,Dallas,+1 972-285-3480,https://crashchampions.com/locations/crash-champions-e-mesquite,,32.793384252408515,-96.61420121714112,openstreetmap,https://www.openstreetmap.org/way/669789469
+way/669789491,Automotive Solutions,body_shop,,Neville Court,1021,Mesquite,75150,TX,Dallas,,,,32.795784250000004,-96.6130833,openstreetmap,https://www.openstreetmap.org/way/669789491
+way/671735106,Kwik Kar,body_shop,,Clay Mathis Road,520,Mesquite,75181,TX,Dallas,,,,32.759565499999994,-96.5612062,openstreetmap,https://www.openstreetmap.org/way/671735106
+way/671737422,MasterTech Auto Center,body_shop,,Newsom Road,2504,Mesquite,75181,TX,Dallas,,,,32.7587545,-96.5569156,openstreetmap,https://www.openstreetmap.org/way/671737422
+way/672614051,B&D Paint & Body,body_shop,,North Belt Line Road,1330,Mesquite,75149,TX,Dallas,,,,32.78175690102648,-96.59534242606094,openstreetmap,https://www.openstreetmap.org/way/672614051
+way/672802900,Nations Auto Glass,body_shop,,North Bryan - Belt Line Road,1100,Mesquite,75149,TX,Dallas,,,,32.778886083962206,-96.59656752631587,openstreetmap,https://www.openstreetmap.org/way/672802900
+way/673437038,Bumper Man,body_shop,,Airport Boulevard,1432,Mesquite,75181,TX,Dallas,,,,32.74909675,-96.53301255,openstreetmap,https://www.openstreetmap.org/way/673437038
+way/673915513,Pep Boys Distribution Center,body_shop,,East Kearney Street,1130,Mesquite,75149,TX,Dallas,,,,32.768978749999995,-96.58383249999999,openstreetmap,https://www.openstreetmap.org/way/673915513
+way/673932831,Williams Paint & Body,body_shop,,Military Parkway,924,Mesquite,75149,TX,Dallas,,,,32.76649452149735,-96.61040267897114,openstreetmap,https://www.openstreetmap.org/way/673932831
+way/673936364,GJ Automotive,body_shop,,West Davis Street,222,Mesquite,75149,TX,Dallas,,,,32.7660809,-96.6015381,openstreetmap,https://www.openstreetmap.org/way/673936364
+way/673945123,BYT Lube Service,body_shop,,Seagoville Road,12309,Balch Springs,75180,TX,Dallas,,,,32.7052705,-96.6164631,openstreetmap,https://www.openstreetmap.org/way/673945123
+way/676195603,Lube Masters & Auto Repair,body_shop,,Neville Court,1019,Mesquite,75150,TX,Dallas,,,,32.7958073243281,-96.6127819928434,openstreetmap,https://www.openstreetmap.org/way/676195603
+way/679557207,C&M Tire-Wheel,body_shop,,,,,,TX,Dallas,,,,32.945423,-96.66481239999997,openstreetmap,https://www.openstreetmap.org/way/679557207
+way/692447003,City Garage,body_shop,,West Campbell Road,6246,,,TX,Dallas,,,,32.972220124658584,-96.68209984557718,openstreetmap,https://www.openstreetmap.org/way/692447003
+way/692481672,,body_shop,,,,,,TX,Dallas,,,,32.91296998948492,-96.52796796463637,openstreetmap,https://www.openstreetmap.org/way/692481672
+way/704729476,Freestyle Paint & Body,body_shop,,Hickory Tree Road,2515,Balch Springs,75180,TX,Dallas,,,,32.734677770105634,-96.62298931060822,openstreetmap,https://www.openstreetmap.org/way/704729476
+way/706811234,Motorvation Racing,body_shop,,North Aston Drive,427,Sunnyvale,75182,TX,Dallas,,,,32.7713173,-96.56064105,openstreetmap,https://www.openstreetmap.org/way/706811234
+way/706821897,H&J Alignment and Brakes,body_shop,,South Galloway Avenue,208,Mesquite,75149,TX,Dallas,,,,32.7658943,-96.59904119999999,openstreetmap,https://www.openstreetmap.org/way/706821897
+way/706821898,Affordable Kar Kare,body_shop,,South Galloway Avenue,222,Mesquite,75149,TX,Dallas,,,,32.76559211443233,-96.59855783803967,openstreetmap,https://www.openstreetmap.org/way/706821898
+way/707895637,Sachse Tire,body_shop,,,,,,TX,Dallas,,,,32.97539619037009,-96.5959159341833,openstreetmap,https://www.openstreetmap.org/way/707895637
+way/709817771,,body_shop,,,,,,TX,Dallas,,,,32.82548607843616,-96.82251455220923,openstreetmap,https://www.openstreetmap.org/way/709817771
+way/711055062,Brake Stop,body_shop,,Live Oak Street,4308,,,TX,Dallas,+1 214 821 6040,http://www.brakestopdallas.com/,,32.797958799999996,-96.77743954999998,openstreetmap,https://www.openstreetmap.org/way/711055062
+way/713171282,A-Team Automotive Repair,body_shop,,South Collins Road,250,Sunnyvale,75182,TX,Dallas,,,,32.77582861388341,-96.56861087279103,openstreetmap,https://www.openstreetmap.org/way/713171282
+way/713247051,Take 5 Oil Change,body_shop,,,,,,TX,Dallas,,,,32.6467245,-96.91964850000001,openstreetmap,https://www.openstreetmap.org/way/713247051
+way/830439481,Anderson Automotive,body_shop,,West Main Street,517,Mesquite,75149,TX,Dallas,,,,32.767529797144014,-96.60396735954633,openstreetmap,https://www.openstreetmap.org/way/830439481
+way/830467057,Town East Automotive,body_shop,,Towne Centre Drive,2816,Mesquite,75150,TX,Dallas,,,,32.80447609613447,-96.6215473845487,openstreetmap,https://www.openstreetmap.org/way/830467057
+way/859497018,Galicia Body Shop,body_shop,,US Highway 80,2612,Mesquite,75149,TX,Dallas,,,,32.79166452984737,-96.63840464146226,openstreetmap,https://www.openstreetmap.org/way/859497018
+way/941073310,Dallas Star Auto & Tire,body_shop,,Samuell Boulevard,4616,Mesquite,75149,TX,Dallas,,,,32.791923163817295,-96.66921362535778,openstreetmap,https://www.openstreetmap.org/way/941073310
+way/993792459,,body_shop,,,,,,TX,Dallas,,,,32.94086220022555,-96.74778303788779,openstreetmap,https://www.openstreetmap.org/way/993792459
+way/1014492454,J.T. Automotive,collision_repair,,,,,,TX,Dallas,,,,32.77850672280285,-96.87905793715917,openstreetmap,https://www.openstreetmap.org/way/1014492454
+way/1051410002,Collision Masters,body_shop,,,,,,TX,Dallas,,,,32.94931223162126,-96.73150088325563,openstreetmap,https://www.openstreetmap.org/way/1051410002
+way/1121496051,A & B Muffler Plus,body_shop,,North Galloway Avenue,1924,Mesquite,75149,TX,Dallas,,,,32.7903468161146,-96.60960204585537,openstreetmap,https://www.openstreetmap.org/way/1121496051
+way/1144542638,A-Plus,body_shop,,,,,,TX,Dallas,,,,32.76011863222093,-96.74399697673478,openstreetmap,https://www.openstreetmap.org/way/1144542638
+way/1268452934,,body_shop,,,,,,TX,Dallas,,,,32.90187201273584,-96.89908433394359,openstreetmap,https://www.openstreetmap.org/way/1268452934
+way/1279205633,Caliber Auto Care,collision_repair,,State Highway 78 South,5444,Sachse,75048,TX,Dallas,+1-214-978-4414,https://www.caliber.com/find-a-location/cac-sachse,,32.9735182603357,-96.598779254616,openstreetmap,https://www.openstreetmap.org/way/1279205633
+way/1293503492,Hercules Muffler & Radiator Shop,body_shop,,South Carroll Avenue,402,Dallas,75223,TX,Dallas,+1 214-826-8886,,,32.78995745779437,-96.76527365950506,openstreetmap,https://www.openstreetmap.org/way/1293503492
+way/1298966470,Columbia Auto Repair,body_shop,,North Collett Avenue,113,,,TX,Dallas,+1 214-821-8118,,,32.79685958654674,-96.76258839071947,openstreetmap,https://www.openstreetmap.org/way/1298966470
+way/1300741631,City Garage,body_shop,,,,,,TX,Dallas,,,,32.94549444688726,-96.61743976267726,openstreetmap,https://www.openstreetmap.org/way/1300741631
+way/1339366809,,body_shop,,,,,,TX,Dallas,,,,32.945891874898216,-96.99269003547244,openstreetmap,https://www.openstreetmap.org/way/1339366809
+way/1339366811,,body_shop,,,,,,TX,Dallas,,,,32.94599334999999,-96.9931045,openstreetmap,https://www.openstreetmap.org/way/1339366811
+way/1410788115,Take 5 Oil Change,body_shop,,,,,,TX,Dallas,,,,32.802080085933056,-96.78154784891564,openstreetmap,https://www.openstreetmap.org/way/1410788115
+way/1430907815,Jay's Auto & Muffler,body_shop,,,,,,TX,Dallas,,,,32.60657152747119,-96.82222555123626,openstreetmap,https://www.openstreetmap.org/way/1430907815
+way/1473447625,Javi's Auto Repair,body_shop,,Scyene Road,1711,Mesquite,75149,TX,Dallas,,,,32.7689228,-96.6241034,openstreetmap,https://www.openstreetmap.org/way/1473447625
+way/1473447627,Mesquite State Inspection,body_shop,,Scyene Road,1711,Mesquite,75149,TX,Dallas,,,,32.76903141807889,-96.62396138497944,openstreetmap,https://www.openstreetmap.org/way/1473447627
+way/1482383878,VRG Automotive,body_shop,,North Galloway Avenue,201,Mesquite,75149,TX,Dallas,,,,32.76794702636978,-96.59964920867851,openstreetmap,https://www.openstreetmap.org/way/1482383878
+way/1482383879,Miracle Dent Repair,body_shop,,West Texas Street,125,Mesquite,75149,TX,Dallas,,,,32.76804940889038,-96.60002466821751,openstreetmap,https://www.openstreetmap.org/way/1482383879
+way/1495761135,Dana's Customs,body_shop,,Ferguson Road,7232,,,TX,Dallas,,https://www.danascustoms.com/,,32.795622451680536,-96.72086013835819,openstreetmap,https://www.openstreetmap.org/way/1495761135
+way/1495761168,Compadres Automotive,body_shop,,Ferguson Road,7708,,,TX,Dallas,,,,32.79914118329296,-96.71655558508299,openstreetmap,https://www.openstreetmap.org/way/1495761168
+way/1508787945,Express Oil Change,body_shop,,North Buckner Boulevard,2806,,,TX,Dallas,,,,32.81078749925016,-96.68440873478266,openstreetmap,https://www.openstreetmap.org/way/1508787945
+way/1523121277,Mr. Auto Repair,body_shop,,Garland Road,10108,,,TX,Dallas,,,,32.839400274881505,-96.69480495125195,openstreetmap,https://www.openstreetmap.org/way/1523121277
+way/1532180016,Express Lube & Tune,body_shop,,Garland Road,10404,,,TX,Dallas,,,,32.84187128796079,-96.69178036015289,openstreetmap,https://www.openstreetmap.org/way/1532180016
+way/1569173465,Take 5 Oil Change,body_shop,,,,,,TX,Dallas,,,,32.84593661552715,-96.5951759960246,openstreetmap,https://www.openstreetmap.org/way/1569173465
+way/1583831815,Eagle Transmission & Auto Repair,body_shop,,North Galloway Avenue,2233,Mesquite,75150,TX,Dallas,,,,32.79603212426304,-96.61214245710009,openstreetmap,https://www.openstreetmap.org/way/1583831815
+way/1583853889,Take 5 Oil Change,body_shop,,,,,,TX,Dallas,,,,32.95277635167083,-96.85740325025351,openstreetmap,https://www.openstreetmap.org/way/1583853889
