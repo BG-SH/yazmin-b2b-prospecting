@@ -35,6 +35,8 @@ interface BusinessRow {
     status: string;
     created_at: string;
 
+    commercial_category: string;
+
 }
 
 interface DuplicateResult {
@@ -85,7 +87,9 @@ export class BusinessRepository {
         osm_id,
         email_status,
         status,
-        created_at
+        created_at,
+
+        commercial_category
 
         )
         VALUES (
@@ -116,7 +120,9 @@ export class BusinessRepository {
         @osmId,
         @emailStatus,
         @status,
-        @createdAt
+        @createdAt,
+
+        @commercialCategory
         )
     `);
 
@@ -293,6 +299,7 @@ export class BusinessRepository {
            email: business.email ?? null,
            sourceUrl: business.sourceUrl ?? null,
            osmId: business.osmId ?? null,
+           commercialCategory: business.commercialCategory,
 
            normalizedPhone,
            normalizedWebsite,
@@ -404,6 +411,17 @@ export class BusinessRepository {
             .get() as { total: number };
 
         return result.total;
+    }
+
+    updateCommercialCategory(
+    id: number,
+    commercialCategory: Business["commercialCategory"]
+    ): void {
+        db.prepare(`
+            UPDATE businesses
+            SET commercial_category = ?
+            WHERE id = ?
+        `).run(commercialCategory, id);
     }
 
 }

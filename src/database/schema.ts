@@ -10,6 +10,7 @@ export function initializeDatabase(): void {
 
             name TEXT,
             category TEXT NOT NULL,
+            commercial_category TEXT NOT NULL DEFAULT 'unclassified',
 
             address TEXT,
             city TEXT,
@@ -179,7 +180,8 @@ export function initializeDatabase(): void {
         "house_number",
         "postcode",
         "latitude",
-        "longitude"
+        "longitude",
+        "commercial_category"
     ];
 
     for (const column of newColumns) {
@@ -205,6 +207,13 @@ export function initializeDatabase(): void {
                 db.exec(`
                     ALTER TABLE businesses
                     ADD COLUMN ${column} REAL;
+                `);
+
+            } else if (column === "commercial_category") {
+
+                db.exec(`
+                    ALTER TABLE businesses
+                    ADD COLUMN commercial_category TEXT NOT NULL DEFAULT 'unclassified'
                 `);
 
             } else {

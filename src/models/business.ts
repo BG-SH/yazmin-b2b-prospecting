@@ -8,6 +8,15 @@ export const BusinessSchema = z.object({
         "collision_repair"
     ]),
 
+    commercialCategory: z.enum([
+        "collision_center",
+        "auto_body_shop",
+        "general_auto_repair",
+        "tire_shop",
+        "other_automotive",
+        "unclassified"
+    ]).default("unclassified"),
+
     address: z.string().optional(),
 
     street: z.string().optional(),
